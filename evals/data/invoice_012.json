@@ -1,0 +1,26 @@
+{
+  "supplier_name": "Papelaria Central Lda",
+  "supplier_vat_number": "PT574395751",
+  "invoice_number": "FT 2026/6074",
+  "issue_date": "2026-02-08",
+  "due_date": "2026-02-23",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Transporte de mercadorias",
+      "quantity": "7",
+      "unit_price": "890.35",
+      "vat_rate": "23"
+    },
+    {
+      "description": "Licença software anual",
+      "quantity": "16",
+      "unit_price": "1640.95",
+      "vat_rate": "23"
+    }
+  ],
+  "subtotal": "32487.65",
+  "vat_total": "7472.16",
+  "total": "39959.81",
+  "confidence": 1.0
+}

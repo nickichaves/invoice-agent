@@ -1,0 +1,38 @@
+{
+  "supplier_name": "Papelaria Central Lda",
+  "supplier_vat_number": "PT551163720",
+  "invoice_number": "FT 2026/7209",
+  "issue_date": "2026-11-11",
+  "due_date": "2026-11-26",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Transporte de mercadorias",
+      "quantity": "13",
+      "unit_price": "1953.65",
+      "vat_rate": "23"
+    },
+    {
+      "description": "Resmas de papel A4",
+      "quantity": "6",
+      "unit_price": "450.65",
+      "vat_rate": "23"
+    },
+    {
+      "description": "Licença software anual",
+      "quantity": "1",
+      "unit_price": "401.23",
+      "vat_rate": "23"
+    },
+    {
+      "description": "Consultoria (horas)",
+      "quantity": "15",
+      "unit_price": "2119.19",
+      "vat_rate": "23"
+    }
+  ],
+  "subtotal": "60290.43",
+  "vat_total": "13866.80",
+  "total": "74167.23",
+  "confidence": 1.0
+}

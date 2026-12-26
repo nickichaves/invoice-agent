@@ -1,0 +1,26 @@
+{
+  "supplier_name": "Consultoria Atlântica",
+  "supplier_vat_number": "PT588181749",
+  "invoice_number": "FT 2026/1319",
+  "issue_date": "2026-05-08",
+  "due_date": "2026-07-07",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Licença software anual",
+      "quantity": "15",
+      "unit_price": "1299.85",
+      "vat_rate": "23"
+    },
+    {
+      "description": "Transporte de mercadorias",
+      "quantity": "3",
+      "unit_price": "1260.69",
+      "vat_rate": "23"
+    }
+  ],
+  "subtotal": "23279.82",
+  "vat_total": "5354.36",
+  "total": "28634.18",
+  "confidence": 1.0
+}

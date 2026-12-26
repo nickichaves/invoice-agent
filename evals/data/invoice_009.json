@@ -1,0 +1,26 @@
+{
+  "supplier_name": "TecnoServ SA",
+  "supplier_vat_number": "PT592815900",
+  "invoice_number": "FT 2026/1252",
+  "issue_date": "2026-04-20",
+  "due_date": "2026-05-20",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Impressão de folhetos",
+      "quantity": "9",
+      "unit_price": "915.66",
+      "vat_rate": "23"
+    },
+    {
+      "description": "Consultoria (horas)",
+      "quantity": "12",
+      "unit_price": "1247.95",
+      "vat_rate": "23"
+    }
+  ],
+  "subtotal": "23216.34",
+  "vat_total": "5339.76",
+  "total": "28566.10",
+  "confidence": 1.0
+}

@@ -1,0 +1,32 @@
+{
+  "supplier_name": "Papelaria Central Lda",
+  "supplier_vat_number": "PT558948111",
+  "invoice_number": "FT 2026/3844",
+  "issue_date": "2026-02-03",
+  "due_date": "2026-03-05",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Resmas de papel A4",
+      "quantity": "6",
+      "unit_price": "713.95",
+      "vat_rate": "23"
+    },
+    {
+      "description": "Licença software anual",
+      "quantity": "14",
+      "unit_price": "2232.14",
+      "vat_rate": "23"
+    },
+    {
+      "description": "Impressão de folhetos",
+      "quantity": "9",
+      "unit_price": "1069.16",
+      "vat_rate": "23"
+    }
+  ],
+  "subtotal": "45156.10",
+  "vat_total": "10385.90",
+  "total": "55542.00",
+  "confidence": 1.0
+}

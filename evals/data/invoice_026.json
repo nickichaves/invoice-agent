@@ -1,0 +1,26 @@
+{
+  "supplier_name": "CloudNet Portugal",
+  "supplier_vat_number": "PT531982963",
+  "invoice_number": "FT 2026/5443",
+  "issue_date": "2026-08-05",
+  "due_date": "2026-09-04",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Resmas de papel A4",
+      "quantity": "17",
+      "unit_price": "1649.51",
+      "vat_rate": "23"
+    },
+    {
+      "description": "Transporte de mercadorias",
+      "quantity": "17",
+      "unit_price": "370.18",
+      "vat_rate": "23"
+    }
+  ],
+  "subtotal": "34334.73",
+  "vat_total": "7896.99",
+  "total": "42231.72",
+  "confidence": 1.0
+}

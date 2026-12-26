@@ -1,0 +1,26 @@
+{
+  "supplier_name": "Consultoria Atlântica",
+  "supplier_vat_number": "PT574121544",
+  "invoice_number": "FT 2026/7941",
+  "issue_date": "2026-03-17",
+  "due_date": "2026-04-01",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Transporte de mercadorias",
+      "quantity": "5",
+      "unit_price": "1813.97",
+      "vat_rate": "23"
+    },
+    {
+      "description": "Resmas de papel A4",
+      "quantity": "17",
+      "unit_price": "786.42",
+      "vat_rate": "23"
+    }
+  ],
+  "subtotal": "22438.99",
+  "vat_total": "5160.97",
+  "total": "27599.96",
+  "confidence": 1.0
+}

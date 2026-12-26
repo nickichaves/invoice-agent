@@ -1,0 +1,20 @@
+{
+  "supplier_name": "Papelaria Central Lda",
+  "supplier_vat_number": "PT293100250",
+  "invoice_number": "FT 2026/1818",
+  "issue_date": "2026-07-27",
+  "due_date": "2026-08-26",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Resmas de papel A4",
+      "quantity": "18",
+      "unit_price": "1789.32",
+      "vat_rate": "23"
+    }
+  ],
+  "subtotal": "32207.76",
+  "vat_total": "7407.78",
+  "total": "39615.54",
+  "confidence": 1.0
+}

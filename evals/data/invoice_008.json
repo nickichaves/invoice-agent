@@ -1,0 +1,38 @@
+{
+  "supplier_name": "Gráfica Lusitana",
+  "supplier_vat_number": "PT295289074",
+  "invoice_number": "FT 2026/9263",
+  "issue_date": "2026-07-13",
+  "due_date": "2026-08-12",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Resmas de papel A4",
+      "quantity": "16",
+      "unit_price": "1667.75",
+      "vat_rate": "23"
+    },
+    {
+      "description": "Transporte de mercadorias",
+      "quantity": "2",
+      "unit_price": "504.67",
+      "vat_rate": "23"
+    },
+    {
+      "description": "Resmas de papel A4",
+      "quantity": "7",
+      "unit_price": "1160.07",
+      "vat_rate": "23"
+    },
+    {
+      "description": "Licença software anual",
+      "quantity": "4",
+      "unit_price": "896.43",
+      "vat_rate": "23"
+    }
+  ],
+  "subtotal": "39399.55",
+  "vat_total": "9061.90",
+  "total": "48461.45",
+  "confidence": 1.0
+}

@@ -1,0 +1,20 @@
+{
+  "supplier_name": "Consultoria Atlântica",
+  "supplier_vat_number": "PT591186250",
+  "invoice_number": "FT 2026/2590",
+  "issue_date": "2026-08-14",
+  "due_date": "2026-08-29",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Consultoria (horas)",
+      "quantity": "19",
+      "unit_price": "2073.56",
+      "vat_rate": "23"
+    }
+  ],
+  "subtotal": "39397.64",
+  "vat_total": "9061.46",
+  "total": "48459.10",
+  "confidence": 1.0
+}

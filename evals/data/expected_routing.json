@@ -1,0 +1,122 @@
+{
+  "invoice_001": {
+    "expected": "posted",
+    "scenario": "pt_format"
+  },
+  "invoice_002": {
+    "expected": "posted",
+    "scenario": "clean"
+  },
+  "invoice_003": {
+    "expected": "needs_review",
+    "scenario": "bad_nif"
+  },
+  "invoice_004": {
+    "expected": "posted",
+    "scenario": "pt_format"
+  },
+  "invoice_005": {
+    "expected": "posted",
+    "scenario": "multi_rate"
+  },
+  "invoice_006": {
+    "expected": "needs_review",
+    "scenario": "bad_nif"
+  },
+  "invoice_007": {
+    "expected": "posted",
+    "scenario": "multi_rate"
+  },
+  "invoice_008": {
+    "expected": "posted",
+    "scenario": "pt_format"
+  },
+  "invoice_009": {
+    "expected": "needs_review",
+    "scenario": "bad_total"
+  },
+  "invoice_010": {
+    "expected": "posted",
+    "scenario": "multi_rate"
+  },
+  "invoice_011": {
+    "expected": "posted",
+    "scenario": "multi_rate"
+  },
+  "invoice_012": {
+    "expected": "needs_review",
+    "scenario": "bad_nif"
+  },
+  "invoice_013": {
+    "expected": "needs_review",
+    "scenario": "bad_total"
+  },
+  "invoice_014": {
+    "expected": "needs_review",
+    "scenario": "bad_total"
+  },
+  "invoice_015": {
+    "expected": "posted",
+    "scenario": "multi_rate"
+  },
+  "invoice_016": {
+    "expected": "needs_review",
+    "scenario": "duplicate"
+  },
+  "invoice_017": {
+    "expected": "posted",
+    "scenario": "clean"
+  },
+  "invoice_018": {
+    "expected": "posted",
+    "scenario": "multi_rate"
+  },
+  "invoice_019": {
+    "expected": "posted",
+    "scenario": "clean"
+  },
+  "invoice_020": {
+    "expected": "posted",
+    "scenario": "pt_format"
+  },
+  "invoice_021": {
+    "expected": "posted",
+    "scenario": "clean"
+  },
+  "invoice_022": {
+    "expected": "needs_review",
+    "scenario": "bad_total"
+  },
+  "invoice_023": {
+    "expected": "posted",
+    "scenario": "multi_rate"
+  },
+  "invoice_024": {
+    "expected": "posted",
+    "scenario": "multi_rate"
+  },
+  "invoice_025": {
+    "expected": "posted",
+    "scenario": "clean"
+  },
+  "invoice_026": {
+    "expected": "posted",
+    "scenario": "pt_format"
+  },
+  "invoice_027": {
+    "expected": "posted",
+    "scenario": "multi_rate"
+  },
+  "invoice_028": {
+    "expected": "posted",
+    "scenario": "clean"
+  },
+  "invoice_029": {
+    "expected": "posted",
+    "scenario": "clean"
+  },
+  "invoice_030": {
+    "expected": "posted",
+    "scenario": "clean"
+  }
+}

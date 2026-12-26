@@ -1,0 +1,38 @@
+{
+  "supplier_name": "Gráfica Lusitana",
+  "supplier_vat_number": "PT253043522",
+  "invoice_number": "FT 2026/117",
+  "issue_date": "2026-06-13",
+  "due_date": "2026-06-28",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Serviço de limpeza",
+      "quantity": "17",
+      "unit_price": "1724.71",
+      "vat_rate": "23"
+    },
+    {
+      "description": "Licença software anual",
+      "quantity": "8",
+      "unit_price": "1328.13",
+      "vat_rate": "23"
+    },
+    {
+      "description": "Resmas de papel A4",
+      "quantity": "3",
+      "unit_price": "697.50",
+      "vat_rate": "23"
+    },
+    {
+      "description": "Resmas de papel A4",
+      "quantity": "5",
+      "unit_price": "1052.29",
+      "vat_rate": "23"
+    }
+  ],
+  "subtotal": "47299.06",
+  "vat_total": "10878.78",
+  "total": "58177.84",
+  "confidence": 1.0
+}

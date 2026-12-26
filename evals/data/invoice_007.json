@@ -1,0 +1,26 @@
+{
+  "supplier_name": "Transportes Norte Lda",
+  "supplier_vat_number": "PT246563214",
+  "invoice_number": "FT 2026/2987",
+  "issue_date": "2026-03-08",
+  "due_date": "2026-05-07",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Resmas de papel A4",
+      "quantity": "16",
+      "unit_price": "2183.66",
+      "vat_rate": "23"
+    },
+    {
+      "description": "Serviço de limpeza",
+      "quantity": "9",
+      "unit_price": "744.06",
+      "vat_rate": "23"
+    }
+  ],
+  "subtotal": "41635.10",
+  "vat_total": "9576.07",
+  "total": "51211.17",
+  "confidence": 1.0
+}

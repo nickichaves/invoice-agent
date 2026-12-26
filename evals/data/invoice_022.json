@@ -1,0 +1,32 @@
+{
+  "supplier_name": "CloudNet Portugal",
+  "supplier_vat_number": "PT220831246",
+  "invoice_number": "FT 2026/925",
+  "issue_date": "2026-03-07",
+  "due_date": "2026-04-06",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Consultoria (horas)",
+      "quantity": "7",
+      "unit_price": "765.11",
+      "vat_rate": "23"
+    },
+    {
+      "description": "Transporte de mercadorias",
+      "quantity": "17",
+      "unit_price": "1767.01",
+      "vat_rate": "23"
+    },
+    {
+      "description": "Licença software anual",
+      "quantity": "9",
+      "unit_price": "914.64",
+      "vat_rate": "23"
+    }
+  ],
+  "subtotal": "43626.70",
+  "vat_total": "10034.14",
+  "total": "53670.84",
+  "confidence": 1.0
+}

@@ -1,0 +1,20 @@
+{
+  "supplier_name": "Consultoria Atlântica",
+  "supplier_vat_number": "PT584777183",
+  "invoice_number": "FT 2026/3364",
+  "issue_date": "2026-05-03",
+  "due_date": "2026-06-02",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Serviço de limpeza",
+      "quantity": "15",
+      "unit_price": "205.44",
+      "vat_rate": "23"
+    }
+  ],
+  "subtotal": "3081.60",
+  "vat_total": "708.77",
+  "total": "3790.37",
+  "confidence": 1.0
+}

@@ -1,0 +1,26 @@
+{
+  "supplier_name": "CloudNet Portugal",
+  "supplier_vat_number": "PT252538889",
+  "invoice_number": "FT 2026/5501",
+  "issue_date": "2026-11-08",
+  "due_date": "2027-01-07",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Refeições",
+      "quantity": "13",
+      "unit_price": "1944.53",
+      "vat_rate": "13"
+    },
+    {
+      "description": "Refeições",
+      "quantity": "7",
+      "unit_price": "1361.95",
+      "vat_rate": "13"
+    }
+  ],
+  "subtotal": "34812.54",
+  "vat_total": "4525.63",
+  "total": "39338.17",
+  "confidence": 1.0
+}

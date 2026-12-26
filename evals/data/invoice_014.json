@@ -1,0 +1,38 @@
+{
+  "supplier_name": "Consultoria Atlântica",
+  "supplier_vat_number": "PT252882008",
+  "invoice_number": "FT 2026/1783",
+  "issue_date": "2026-09-24",
+  "due_date": "2026-10-09",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Licença software anual",
+      "quantity": "7",
+      "unit_price": "78.38",
+      "vat_rate": "23"
+    },
+    {
+      "description": "Serviço de limpeza",
+      "quantity": "7",
+      "unit_price": "772.99",
+      "vat_rate": "23"
+    },
+    {
+      "description": "Consultoria (horas)",
+      "quantity": "8",
+      "unit_price": "2006.94",
+      "vat_rate": "23"
+    },
+    {
+      "description": "Consultoria (horas)",
+      "quantity": "11",
+      "unit_price": "684.90",
+      "vat_rate": "23"
+    }
+  ],
+  "subtotal": "29549.01",
+  "vat_total": "6796.27",
+  "total": "36355.28",
+  "confidence": 1.0
+}

@@ -1,0 +1,20 @@
+{
+  "supplier_name": "Gráfica Lusitana",
+  "supplier_vat_number": "PT559797117",
+  "invoice_number": "FT 2026/4522",
+  "issue_date": "2026-08-23",
+  "due_date": "2026-10-22",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Resmas de papel A4",
+      "quantity": "10",
+      "unit_price": "1701.40",
+      "vat_rate": "23"
+    }
+  ],
+  "subtotal": "17014.00",
+  "vat_total": "3913.22",
+  "total": "20927.22",
+  "confidence": 1.0
+}

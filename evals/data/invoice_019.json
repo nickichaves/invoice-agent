@@ -1,0 +1,26 @@
+{
+  "supplier_name": "Consultoria Atlântica",
+  "supplier_vat_number": "PT516723260",
+  "invoice_number": "FT 2026/8547",
+  "issue_date": "2026-07-11",
+  "due_date": "2026-08-10",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Serviço de limpeza",
+      "quantity": "11",
+      "unit_price": "246.68",
+      "vat_rate": "23"
+    },
+    {
+      "description": "Impressão de folhetos",
+      "quantity": "12",
+      "unit_price": "56.07",
+      "vat_rate": "23"
+    }
+  ],
+  "subtotal": "3386.32",
+  "vat_total": "778.85",
+  "total": "4165.17",
+  "confidence": 1.0
+}

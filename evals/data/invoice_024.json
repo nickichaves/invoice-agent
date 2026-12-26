@@ -1,0 +1,26 @@
+{
+  "supplier_name": "Limpezas Tejo Unipessoal",
+  "supplier_vat_number": "PT514620161",
+  "invoice_number": "FT 2026/8389",
+  "issue_date": "2026-11-10",
+  "due_date": "2027-01-09",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Livros técnicos",
+      "quantity": "2",
+      "unit_price": "1209.42",
+      "vat_rate": "6"
+    },
+    {
+      "description": "Serviço de limpeza",
+      "quantity": "6",
+      "unit_price": "710.26",
+      "vat_rate": "23"
+    }
+  ],
+  "subtotal": "6680.40",
+  "vat_total": "1125.29",
+  "total": "7805.69",
+  "confidence": 1.0
+}

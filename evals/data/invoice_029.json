@@ -1,0 +1,20 @@
+{
+  "supplier_name": "Papelaria Central Lda",
+  "supplier_vat_number": "PT231925441",
+  "invoice_number": "FT 2026/9402",
+  "issue_date": "2026-03-01",
+  "due_date": "2026-03-31",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Transporte de mercadorias",
+      "quantity": "9",
+      "unit_price": "1766.61",
+      "vat_rate": "23"
+    }
+  ],
+  "subtotal": "15899.49",
+  "vat_total": "3656.88",
+  "total": "19556.37",
+  "confidence": 1.0
+}

@@ -1,0 +1,38 @@
+{
+  "supplier_name": "Limpezas Tejo Unipessoal",
+  "supplier_vat_number": "PT501815902",
+  "invoice_number": "FT 2026/8413",
+  "issue_date": "2026-04-02",
+  "due_date": "2026-04-17",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Transporte de mercadorias",
+      "quantity": "3",
+      "unit_price": "635.88",
+      "vat_rate": "23"
+    },
+    {
+      "description": "Resmas de papel A4",
+      "quantity": "18",
+      "unit_price": "1117.85",
+      "vat_rate": "23"
+    },
+    {
+      "description": "Resmas de papel A4",
+      "quantity": "19",
+      "unit_price": "329.53",
+      "vat_rate": "23"
+    },
+    {
+      "description": "Licença software anual",
+      "quantity": "19",
+      "unit_price": "2489.36",
+      "vat_rate": "23"
+    }
+  ],
+  "subtotal": "75587.85",
+  "vat_total": "17385.21",
+  "total": "92973.06",
+  "confidence": 1.0
+}

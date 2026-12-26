@@ -1,0 +1,26 @@
+{
+  "supplier_name": "Papelaria Central Lda",
+  "supplier_vat_number": "PT237865794",
+  "invoice_number": "FT 2026/7524",
+  "issue_date": "2026-06-10",
+  "due_date": "2026-06-25",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Impressão de folhetos",
+      "quantity": "8",
+      "unit_price": "219.57",
+      "vat_rate": "23"
+    },
+    {
+      "description": "Consultoria (horas)",
+      "quantity": "10",
+      "unit_price": "1381.77",
+      "vat_rate": "23"
+    }
+  ],
+  "subtotal": "15574.26",
+  "vat_total": "3582.08",
+  "total": "19156.34",
+  "confidence": 1.0
+}

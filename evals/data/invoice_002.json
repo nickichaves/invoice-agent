@@ -1,0 +1,26 @@
+{
+  "supplier_name": "Transportes Norte Lda",
+  "supplier_vat_number": "PT530824620",
+  "invoice_number": "FT 2026/8958",
+  "issue_date": "2026-02-19",
+  "due_date": "2026-03-21",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Resmas de papel A4",
+      "quantity": "19",
+      "unit_price": "1502.37",
+      "vat_rate": "23"
+    },
+    {
+      "description": "Impressão de folhetos",
+      "quantity": "7",
+      "unit_price": "981.21",
+      "vat_rate": "23"
+    }
+  ],
+  "subtotal": "35413.50",
+  "vat_total": "8145.11",
+  "total": "43558.61",
+  "confidence": 1.0
+}

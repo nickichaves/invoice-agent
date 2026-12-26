@@ -1,0 +1,32 @@
+{
+  "supplier_name": "Consultoria Atlântica",
+  "supplier_vat_number": "PT251402614",
+  "invoice_number": "FT 2026/4506",
+  "issue_date": "2026-01-21",
+  "due_date": "2026-02-05",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Resmas de papel A4",
+      "quantity": "20",
+      "unit_price": "2249.55",
+      "vat_rate": "23"
+    },
+    {
+      "description": "Licença software anual",
+      "quantity": "3",
+      "unit_price": "698.24",
+      "vat_rate": "23"
+    },
+    {
+      "description": "Resmas de papel A4",
+      "quantity": "15",
+      "unit_price": "35.26",
+      "vat_rate": "23"
+    }
+  ],
+  "subtotal": "47614.62",
+  "vat_total": "10951.36",
+  "total": "58565.98",
+  "confidence": 1.0
+}
