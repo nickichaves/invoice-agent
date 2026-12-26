@@ -76,6 +76,7 @@ def main() -> None:
             mistakes.append(f"{pdf.stem}: routed {actual}, expected {exp['expected']} ({exp['scenario']})")
 
     n = len(pdfs)
+    write_results(args.offline, n, correct, route_ok, by_scenario, mistakes)
     print(f"\nEvaluated {n} invoices\n")
     print("Field accuracy")
     for f in FIELDS:
@@ -89,6 +90,23 @@ def main() -> None:
         print("\nMistakes:")
         for m in mistakes[:40]:
             print("  -", m)
+
+
+def write_results(offline, n, correct, route_ok, by_scenario, mistakes) -> None:
+    """Save a markdown report next to the dataset so it can be committed and linked from the README."""
+    from datetime import date
+    from app.extractor import DEFAULT_MODEL
+    mode = "offline (ground-truth fixtures, checks the rules only)" if offline else f"live, model `{DEFAULT_MODEL}`"
+    lines = [f"# Evaluation results", "", f"Run on {date.today().isoformat()}, mode: {mode}, {n} invoices.", "",
+             "| Field | Accuracy |", "|---|---|"]
+    lines += [f"| {f} | {correct[f] / n:.1%} |" for f in FIELDS]
+    lines += [f"| **Overall** | **{sum(correct.values()) / (n * len(FIELDS)):.1%}** |", "",
+              f"**Routing accuracy: {route_ok / n:.1%}**", "", "| Scenario | Correctly routed |", "|---|---|"]
+    lines += [f"| {s} | {ok}/{tot} |" for s, (ok, tot) in sorted(by_scenario.items())]
+    lines += ["", "## Mistakes", ""] + ([f"- {m}" for m in mistakes] or ["None."])
+    out = DATA.parent / ("RESULTS_offline.md" if offline else "RESULTS.md")
+    out.write_text("\n".join(lines) + "\n")
+    print(f"Wrote {out}")
 
 
 if __name__ == "__main__":
